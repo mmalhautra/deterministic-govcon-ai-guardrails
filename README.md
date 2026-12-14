@@ -3,6 +3,8 @@
 [![License](https://shields.io)](https://opensource.org)
 [![Domain](https://shields.io)]()
 [![Release](https://shields.io)]()
+[![CI Verification](https://github.com)]()
+
 
 ## 1. Problem Statement & National Importance
 Small and mid-sized U.S. businesses (SMBs) form the backbone of the federal and defense industrial supply chain, yet they face high compliance barriers when bidding on and executing government contracts under **FAR/DFARS, NIST SP 800-171, and CMMC 2.0**. While generative AI (LLMs) can accelerate solicitation analysis and proposal drafting, **probabilistic LLM outputs frequently introduce hallucinated compliance claims, misread Contract Line Item Numbers (CLINs), and omit mandatory cybersecurity clauses**—exposing U.S. contractors and agencies to audit failures and contract defaults.
