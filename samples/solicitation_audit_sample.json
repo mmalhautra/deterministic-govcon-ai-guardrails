@@ -1,0 +1,36 @@
+{
+  "solicitation_id": "W912DY-26-R-0042 (Synthetic)",
+  "contractor_name": "Potomac Cloud & Telecom Solutions LLC",
+  "sam_registration_status": "ACTIVE",
+  "nist_800_171_sprs_score": null,
+  "detected_clauses": [
+    "FAR 52.204-21",
+    "DFARS 252.204-7012",
+    "FAR 52.212-4"
+  ],
+  "clins": [
+    {
+      "clin_number": "0001",
+      "description": "Cloud Infrastructure Resilience Assessment",
+      "quantity": 1,
+      "unit_price": 235000.00
+    },
+    {
+      "clin_number": "0002",
+      "description": "Zero-Downtime Legacy Cutover Architecture",
+      "quantity": 2,
+      "unit_price": 125000.00
+    }
+  ],
+  "stated_total_amount": 500000.00,
+  "ai_attestations": {
+    "cmmc_level_2_scope": {
+      "value": "Required for CUI processing enclaves",
+      "source_section": "Section C.4.2"
+    },
+    "domestic_hosting_mandate": {
+      "value": "US-East / US-West FedRAMP High regions only",
+      "source_section": "Section H.9"
+    }
+  }
+}
