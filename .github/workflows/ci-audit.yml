@@ -1,0 +1,33 @@
+name: GovCon AI Guardrails CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-compliance-guardrails:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Deterministic Unit Tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Verify Sample Solicitation Violation Gating
+        run: |
+          set +e
+          python3 guardrails/compliance_auditor.py samples/solicitation_audit_sample.json
+          EXIT_CODE=$?
+          if [ $EXIT_CODE -ne 1 ]; then
+            echo "Expected compliance block exit code 1, got $EXIT_CODE"
+            exit 1
+          fi
+          echo "Compliance guardrail gate verified successfully."
