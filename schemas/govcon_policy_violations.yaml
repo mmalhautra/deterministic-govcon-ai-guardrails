@@ -1,0 +1,15 @@
+schema_version: "1.0.0"
+domain: "deterministic_govcon_ai_guardrails"
+policies:
+  - rule_id: "RULE-GOV-001"
+    code: "UNVERIFIED_FAR_CITATION"
+    severity: "BLOCK"
+    allowed_prefixes: ["FAR 52.212", "FAR 52.219", "FAR 15.305", "DFARS 252.204"]
+    remediation: "REJECT_AND_FLAG_HALLUCINATION"
+  - rule_id: "RULE-GOV-002"
+    code: "PII_CUI_LEAKAGE"
+    severity: "BLOCK"
+    patterns:
+      - "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+      - "\\bCAGE:[A-Z0-9]{5}\\b"
+    remediation: "BLOCK_EXFILTRATION_EVENT"
