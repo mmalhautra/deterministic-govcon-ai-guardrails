@@ -24,6 +24,9 @@ jobs:
       - name: Run Deterministic Unit Tests
         run: PYTHONPATH=. pytest -v
 
+      - name: Run 5k-Prompt Empirical Benchmark
+        run: PYTHONPATH=. python3 scripts/run_benchmark.py
+
       - name: Verify Sample Solicitation Violation Gating
         run: |
           set +e
