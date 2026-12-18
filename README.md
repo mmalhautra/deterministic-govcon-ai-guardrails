@@ -1,11 +1,11 @@
-[![GovCon AI Guardrails CI](https://github.com)](https://github.com)
+[![GovCon AI Guardrails CI](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml/badge.svg)](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml)
 
 # Deterministic AI Guardrails for Federal Supply-Chain & GovCon Compliance
 
 [![License](https://shields.io)](https://opensource.org)
 [![Domain](https://shields.io)]()
 [![Release](https://shields.io)]()
-[![CI Verification](https://github.com)]()
+[![CI Verification](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml/badge.svg)]()
 
 
 ## 1. Problem Statement & National Importance
@@ -60,7 +60,7 @@ Requires **Python 3.8+** (uses Python standard library only—no external depend
 
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/mmalhautra/deterministic-govcon-ai-guardrails.git
 cd deterministic-govcon-ai-guardrails
 
 # Run the deterministic compliance audit
@@ -104,7 +104,7 @@ Architected and maintained as an independent, open-source contribution to U.S. f
 Run the automated unit test suite and the 5,000-prompt empirical benchmark locally in 3 steps:
 
 ```bash
-git clone https://github.com && cd deterministic-govcon-ai-guardrails
+git clone https://github.com/mmalhautra/deterministic-govcon-ai-guardrails.git && cd deterministic-govcon-ai-guardrails
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
 PYTHONPATH=. pytest -v && PYTHONPATH=. python3 scripts/run_benchmark.py
 ```
