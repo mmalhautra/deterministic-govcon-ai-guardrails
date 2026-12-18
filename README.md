@@ -1,10 +1,8 @@
-[![GovCon AI Guardrails CI](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml/badge.svg)](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml)
-
 # Deterministic AI Guardrails for Federal Supply-Chain & GovCon Compliance
 
-[![License](https://shields.io)](https://opensource.org)
-[![Domain](https://shields.io)]()
-[![Release](https://shields.io)]()
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org)
+[![Domain](https://img.shields.io/badge/Domain-GovCon_AI_Compliance-navy.svg)]()
+[![Release](https://img.shields.io/badge/Release-v0.1.0-green.svg)]()
 [![CI Verification](https://github.com/mmalhautra/deterministic-govcon-ai-guardrails/actions/workflows/ci-audit.yml/badge.svg)]()
 
 
