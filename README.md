@@ -1,3 +1,5 @@
+[![GovCon AI Guardrails CI](https://github.com)](https://github.com)
+
 # Deterministic AI Guardrails for Federal Supply-Chain & GovCon Compliance
 
 [![License](https://shields.io)](https://opensource.org)
@@ -95,3 +97,20 @@ Compliance Gate    : [BLOCKED] Deterministic guardrail violations detected
 
 ## 6. Author & Governance Notice
 Architected and maintained as an independent, open-source contribution to U.S. federal supply-chain resilience and trustworthy AI governance. All solicitation numbers, vendor names, and datasets in this repository are 100% synthetic.
+
+---
+
+## Independent Verification & Reproducibility (Quickstart)
+Run the automated unit test suite and the 5,000-prompt empirical benchmark locally in 3 steps:
+
+```bash
+git clone https://github.com && cd deterministic-govcon-ai-guardrails
+python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+PYTHONPATH=. pytest -v && PYTHONPATH=. python3 scripts/run_benchmark.py
+```
+
+## Key Research & Architecture Artifacts
+* [NIST AI RMF & FedRAMP Standards Matrix](research/NIST_FEDRAMP_MATRIX.md)
+* [System & Sequence Architecture (Mermaid)](ARCHITECTURE.md)
+* [5,000-Prompt Empirical Benchmark Report](benchmarks/BENCHMARK_REPORT.md)
+* [Engineering & Empirical Research Log](research/RESEARCH_LOG.md)
